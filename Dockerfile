@@ -6,7 +6,7 @@
 
 # the build runs on the builder's own platform and cross-compiles for the image's (bun build --compile --target)
 # both bases pinned by digest (the multi-platform index), so a moved tag can't change what's built; Dependabot bumps them
-FROM --platform=$BUILDPLATFORM oven/bun:1.3.11@sha256:0733e50325078969732ebe3b15ce4c4be5082f18c4ac1a0f0ca4839c2e4e42a7 AS build
+FROM --platform=$BUILDPLATFORM oven/bun:1.4.5@sha256:3aa040e5445efa09d75bb428a64ba50db13e2b3ac9b6b0c7f145615f62b2ee18 AS build
 ARG TARGETARCH
 WORKDIR /src
 COPY . .
